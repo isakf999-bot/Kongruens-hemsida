@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
+import { Fragment } from "react";
 import { ArrowDown } from "lucide-react";
 import { Haze } from "@/components/Atmosphere";
 import { CtaBand } from "@/components/CtaBand";
 import { FocusText } from "@/components/FocusText";
 import { ServiceDetail } from "@/components/ServiceDetail";
+import { Testimonials } from "@/components/Testimonials";
 import { services } from "@/lib/content";
 import styles from "../service-page.module.css";
 
@@ -39,7 +41,11 @@ export default function ParadigmskiftetPage() {
       </section>
 
       {courses.map((s, i) => (
-        <ServiceDetail key={s.slug} service={s} flip={i % 2 === 1} />
+        <Fragment key={s.slug}>
+          <ServiceDetail service={s} flip={i % 2 === 1} />
+          {/* Mats wants the interviews right after the first course. */}
+          {i === 0 ? <Testimonials /> : null}
+        </Fragment>
       ))}
 
       <CtaBand />

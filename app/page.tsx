@@ -8,6 +8,7 @@ import { HeroMedia } from "@/components/HeroMedia";
 import { Marker } from "@/components/Marker";
 import { Reveal } from "@/components/Reveal";
 import { ServiceCard } from "@/components/ServiceCard";
+import { Testimonials } from "@/components/Testimonials";
 import { bookHref, services, topics } from "@/lib/content";
 import { siteDescription } from "@/lib/site";
 import styles from "./page.module.css";
@@ -207,6 +208,8 @@ export default function HomePage() {
           </Reveal>
         </div>
       </section>
+
+      <Testimonials courseLink />
 
       <section className={styles.help}>
         <Haze flip />

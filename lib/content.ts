@@ -144,6 +144,24 @@ export function serviceAction(service: Service) {
     : { href: `/kontakt?amne=${encodeURIComponent(service.title)}`, label: "Kontakta mig" };
 }
 
+/** Course participants interviewed about Paradigmskiftet. The video carries burned-in subtitles. */
+export const testimonials = [
+  {
+    name: "Michael Tsiparis",
+    role: "Deltagare i Paradigmskiftet",
+    video: "/videos/paradigmskiftet-michael.mp4",
+    poster: "/videos/paradigmskiftet-michael.webp",
+    duration: "1:38",
+  },
+  {
+    name: "Mia Ullnert",
+    role: "Deltagare i Paradigmskiftet",
+    video: "/videos/paradigmskiftet-mia.mp4",
+    poster: "/videos/paradigmskiftet-mia.webp",
+    duration: "1:35",
+  },
+];
+
 export const socials = [
   { name: "Facebook", href: "https://www.facebook.com/groups/497076378788324" },
   { name: "Skool", href: "https://www.skool.com/paradigmskiftet-5939/about" },
