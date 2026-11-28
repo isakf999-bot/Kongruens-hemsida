@@ -592,8 +592,13 @@
     padding-top: var(--space-7);
   }
 
-  .help {
+  /* The interviews follow "Om mig" here too, not the top of the stack. */
+  .interviews {
     order: 6;
+  }
+
+  .help {
+    order: 7;
   }
 
   .session {

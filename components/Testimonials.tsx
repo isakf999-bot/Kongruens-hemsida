@@ -8,9 +8,9 @@ import { testimonials } from "@/lib/content";
 import styles from "./Testimonials.module.css";
 
 /** Interviews with participants of Paradigmskiftet, on the home page and the course page. */
-export function Testimonials({ courseLink = false }: { courseLink?: boolean }) {
+export function Testimonials({ courseLink = false, className }: { courseLink?: boolean; className?: string }) {
   return (
-    <section className={styles.band} aria-labelledby="intervjuer-rubrik">
+    <section className={className ? `${styles.band} ${className}` : styles.band} aria-labelledby="intervjuer-rubrik">
       <Grain className={styles.grain} />
       <div className={styles.inner}>
         <Reveal plain className={styles.head}>

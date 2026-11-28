@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { Fragment } from "react";
 import { ArrowDown } from "lucide-react";
 import { Haze } from "@/components/Atmosphere";
 import { CtaBand } from "@/components/CtaBand";
@@ -40,12 +39,11 @@ export default function ParadigmskiftetPage() {
         </div>
       </section>
 
+      {/* Mats wants the interviews between the top of the page and the first course. */}
+      <Testimonials />
+
       {courses.map((s, i) => (
-        <Fragment key={s.slug}>
-          <ServiceDetail service={s} flip={i % 2 === 1} />
-          {/* Mats wants the interviews right after the first course. */}
-          {i === 0 ? <Testimonials /> : null}
-        </Fragment>
+        <ServiceDetail key={s.slug} service={s} flip={i % 2 === 1} />
       ))}
 
       <CtaBand />

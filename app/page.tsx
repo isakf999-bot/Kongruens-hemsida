@@ -209,7 +209,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <Testimonials courseLink />
+      <Testimonials courseLink className={styles.interviews} />
 
       <section className={styles.help}>
         <Haze flip />
